@@ -6,9 +6,9 @@
 
 ## The entry
 
-> Annual review: Three pumps of rosewater every morning: lovely facial, lousy irrigation; my soil has not been wet since October. I am a fern, not a diffuser. Rating: exfoliated, not hydrated.
+> Annual review: You give my leaves a rosewater facial every morning and tell my roots, 'Tomorrow.' It's been tomorrow since October. I am a fern, not a diffuser. Rating: exfoliated, not hydrated.
 
-**190 characters, one line.** The annual performance review a fern files on its owner.
+**194 characters, one line.** The annual performance review a fern files on its owner.
 
 ## Run it
 
@@ -26,8 +26,8 @@ All three badges above link to the [competition page](https://make.fun/bounty/u-
 The live endpoints documented by make.fun for this repository are:
 
 - Bounty: `https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg`
-- Rank: `https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/<owner>/<repo>/rank.svg`
-- Reward: `https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/<owner>/<repo>/reward.svg`
+- Rank: `https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/Woo19o/makefun-houseplant-entry/rank.svg`
+- Reward: `https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/Woo19o/makefun-houseplant-entry/reward.svg`
 
 The shorter `.../<slug>/bounty.svg`, `.../<slug>/rank.svg`, and `.../<slug>/reward.svg` forms were checked on 2026-12-22 and return HTTP 404, so the README uses the live forms instead.
 

@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Annual review: Three pumps of rosewater every morning: lovely facial, lousy irrigation; "
-    "my soil has not been wet since October. I am a fern, not a diffuser. "
+    "Annual review: You give my leaves a rosewater facial every morning and tell my roots, 'Tomorrow.' "
+    "It's been tomorrow since October. I am a fern, not a diffuser. "
     "Rating: exfoliated, not hydrated."
 )
 
